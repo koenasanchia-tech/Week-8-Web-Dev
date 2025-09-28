@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="#" onclick="showPage('home')">Home</a></li>
+      <li><a href="#" onclick="showPage('about')">About</a></li>
+      <li><a href="#" onclick="showPage('services')">Services</a></li>
+      <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+    </ul>
+  </nav>
+
+ 
+  <section id="home" class="page active">
+    <h1>Welcome to My Portfolio</h1>
+    <p>Welcome to my homepage, where I share a brief introduction about myself.</p>
+  </section>
+
+  <section id="about" class="page">
+    <h1>About Me</h1>
+    <p>My name is Koena Kgomo from Midrand, South Africa.I am an aspiring business analyst and web developer, passionate about using technology and data to solve real   	world problems.I am learning HTML, CSS, and JavaScript to build websites.</p>
+  </section>
+ 
+  <section id="services" class="page">
+    <h1>My Services</h1>
+    <ul>
+      <li>💻 Web Development</li>
+      <li>📊 Data Analysis</li>
+      <li>📈 Business Analysis</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="page">
+    <h1>Contact Me</h1>
+    <form id="contactForm">
+   <li>To get in touch with me, please complete the below form<li>
+      <label>Name:</label><br>
+      <input type="text" required><br><br>
+
+      <label>Email:</label><br>
+      <input type="email" required><br><br>
+
+      <label>Message:</label><br>
+      <textarea required></textarea><br><br>
+
+      <button type="submit">Send</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Koena Kgomo</p>
+  </footer>
+</body>
+</html>
